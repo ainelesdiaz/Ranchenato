@@ -1,0 +1,47 @@
+# Archivos de configuración local
+Modelo/db_connection.php
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+error.log
+access.log
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.bak
+*~
+
+# Carpetas de IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de PHP
+vendor/
+composer.phar
+composer.lock
+
+# Archivos sensibles
+.env
+config.php
+
+# Backups de base de datos
+*.sql.gz
+*.sql.backup
+backup/
+
+# Archivos de sesión
+sessions/
+tmp/
+
+# Dependencias de Node (si se usan en el futuro)
+node_modules/
+package-lock.json
